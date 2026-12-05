@@ -1,0 +1,9 @@
+/* Title only. Iansui © 2025 The Iansui Project Authors, SIL OFL 1.1. */
+@font-face {
+  font-family: Iansui;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/iansui-title.woff2") format("woff2");
+  unicode-range: U+5929, U+6FDB, U+8FF7;
+}
