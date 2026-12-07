@@ -1,283 +1,218 @@
-# TO2H
+# TO₂H / 迷濛天
 
-This is a small website made of ordinary HTML files. There is no build step, no database, and no account system. English pages sit in this folder. Chinese pages sit in `zh`. If you can edit a text file and refresh a browser, you can maintain it.
+This is the public copy of a small website. The pages are ordinary files. There is no account, no form, and no mailing list.
 
-The pages are an invitation to look at a question: modern life is very good at producing specialized knowledge, and the arrangements that connect that knowledge do not always keep pace. The site does not claim that the question has been settled, and it does not claim membership, institutional standing, or a named staff. Placeholders in square brackets mark facts that have not been supplied.
+- English site: https://hunchback-19a.github.io/to2h/
+- Chinese site: https://hunchback-19a.github.io/to2h/zh/
+- Policies, in English: https://hunchback-19a.github.io/to2h/policies.html
+- Policies, in Chinese (使用说明与规范): https://hunchback-19a.github.io/to2h/zh/policies.html
 
-## Put the site on the internet
+The notes below follow those policies. They explain how to suggest a reading, offer a piece of work, report something broken, or correct a factual mistake.
 
-These steps publish the folder you have now, so anyone with the address can open it in a browser. You do not need to buy a domain name. GitHub hosts the files and gives you an address that ends in `github.io`.
+Scroll past the English sections of this README.md for the same content in Chinese. 
+该说明文件中文版位于英文版下方。
 
-The address has two parts. `your-name` is the username you choose when you sign up. `to2h` below is only an example of a repository name. A repository is the copy of this folder that lives on GitHub.
+## What a suggestion is
 
-- English home: `https://your-name.github.io/to2h/`
-- Chinese home: `https://your-name.github.io/to2h/zh/`
+A suggestion is a proposed change. The person who keeps the site reads it and decides whether the pages should change. Sending one does not make you a member, and it does not promise a reply or a change.
 
-The repository has to be public. A public repository means every file you upload can be opened by its address, even when no page links to it. Read the “Leave these files out” list before you upload.
+The site uses a GitHub **pull request** for this. That is a name for a suggested edit that stays separate until someone accepts it. You do not need to know how to program. You do need a free GitHub account.
 
-### 1. Make a GitHub account
+1. Open https://github.com/Hunchback-19A/to2h and sign in.
+2. Open the file for the page you mean. English pages sit in the top folder. Chinese pages sit in the folder named `zh`. The library page is `library/index.html`, or `zh/library/index.html`. The work page is `work/index.html`, or `zh/work/index.html`.
+3. Click the pencil. That lets you propose an edit in the browser.
+4. Write a short summary in the first box. In the larger box, say what you are sending and why.
+5. If the button says **Propose changes**, click it, then **Create pull request**. If it says **Commit changes**, choose the option that opens a pull request, so the edit is reviewed before it reaches the live site.
 
-1. Go to [https://github.com/signup](https://github.com/signup).
-2. Create a username, a password, and an email address. Confirm the email. GitHub will not turn the site on until the email is confirmed.
+Write in English or Chinese, matching the page you are talking about.
 
-### 2. Create an empty public repository
+## Suggest a reading for the library
 
-1. Go to [https://github.com/new](https://github.com/new).
-2. Under **Repository name**, type a short word with no spaces, such as `to2h`. This name becomes part of the web address.
-3. Choose **Public**.
-4. Leave **Add a README** unchecked. This folder already has one, and you will upload it in the next step.
-5. Leave the license menu on **None**. One license cannot cover this folder. Your own pages still have no named copyright holder. The font, the brain model, and the seal horns already have their own permissions, and a repository license would claim you can replace those.
-6. If GitHub asks for a hash algorithm, leave it on **SHA-1**. That choice only decides how Git labels each saved copy. It is not a license, and visitors never see it. SHA-256 is a preview, and you cannot switch later.
-5. Click **Create repository**.
+The library points to readings. It does not store copies of books, papers, or scans.
 
-### 3. Upload the site from the GitHub website
+A suggestion should include:
 
-On the new repository page, click **uploading an existing file**.
+- the title
+- the author or maker
+- the year, if it is known and public
+- the kind of material, such as a book, an essay, a translation, a video, or a sound recording
+- a link you have opened and checked
+- a sentence on why it belongs here: it crosses a usual boundary, or it sits in a useful way beside something already listed
 
-Drag these items from the folder that contains `index.html` onto that page. Drag the folders themselves, so the files inside them keep their places.
+The link should go to a publisher, an author, a journal, a library, or another legitimate page. If you cannot find a safe link, say so. The title and author can still be recorded, and the link left unset. An unchecked link will not be added.
 
-- The folders `assets`, `library`, `work`, and `zh`
-- Every HTML file in the main folder: `index.html`, `about.html`, `hypotheses.html`, `policies.html`, `principles.html`, and `inquiry.html`
-- `README.md`
-- `.nojekyll`
+Do not attach the book, the paper, or a scan. A file can be added only when the author or the rights holder has given clear written permission, and the permission can be shown next to the file.
 
-Leave these out of the drag. They are working files, not pages.
+## Offer something for Work
 
-- The `References` folder. It holds PDFs of other people’s books and papers. Uploading them publishes those copies.
-- Every Word file: `Prompt.docx`, the files whose names start with `Website`, and any file whose name starts with `~$`.
-- The large gecko scan, the TIFF whose name starts with `Gecko_guttatus`. The site uses the small `assets/images/gecko.png` instead.
+Work is for exploratory pieces. It is not a substitute for a published study, and it should not be used as support for homework, research, or a commercial project.
 
-`assets` must include `assets/models/brain-male.glb`. The hypotheses page needs that file. `.nojekyll` is an empty file. It tells GitHub to serve these HTML files as they are.
+A piece can be considered when it fits one of these:
 
-At the bottom of the upload page, replace the summary with `First copy of the site`. Click **Commit changes**.
+- an unexpected connection between subjects usually kept apart
+- a plain-language account of an abstract idea, including ideas from Bruno Latour, close to ordinary life
+- a drawing, chart, or diagram of those connections
+- a note that illustrates, extends, or reconsiders the site’s experiment or its hypotheses
 
-### 4. Turn on the website
+Say whether it is finished, still in progress, or a note. Separate what is established from what is a guess, and say what is still uncertain. A confident tone is not evidence. Name the sources of quotations, ideas, and claims, including the author, the work, the page when there is one, and the year when it is public. A reader should be able to find the source and tell a quotation from a paraphrase.
 
-1. You are already on the repository page. Open **Settings**, then **Pages**, in the left sidebar.
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Set the branch to **main** and the folder to **/ (root)**. Click **Save**.
-4. Stay on that page. After a minute or two, refresh it. A box near the top shows the site address, and it says the site is live.
+Visitor pieces are read before they appear. The person who keeps the site can decline a piece, or ask for a source, a clearer line between fact and guess, or a different wording.
 
-GitHub’s first build can take up to a few minutes. If the address opens and shows a “404” page, wait two minutes and refresh once. Then check that `index.html` is in the repository and that Pages is set to `main` and `/ (root)`.
+## Correct a factual mistake
 
-### 5. Open the site
+Name all of these, so the report can be checked:
 
-Open the address from the Pages settings.
+- the page, and whether it is the English or the Chinese page
+- the paragraph, or enough of the heading to find it
+- the sentence as it appears now
+- what is wrong
+- the source for the correction, with the author, title, page, and year when you have them
 
-- The English site is that address.
-- The Chinese site is the same address with `zh/` on the end.
+A correction can be a wrong date, a wrong name, a quotation that does not match the book, a link that opens the wrong work, or a claim the cited source does not make. A disagreement about taste, or a wish for a different opinion, is a suggestion, not by itself a factual mistake.
 
-Click through Home, About, Hypotheses, Library, Work, and Policies in both languages. The pictures, the seal, and the brain model should load. If a picture is missing, that file was left out of the drag in step 3.
+If the correction is accepted, the changed passage is marked for about six months, so a reader can see that the text moved. The mark is left off when it would make the page hard to read.
 
-### When you change a page later
+## Report something broken
 
-1. Edit the file on your computer and save it.
-2. On GitHub, open the repository and go to the folder that holds that file. A Chinese page is inside `zh`. A picture is inside `assets/images`.
-3. Choose **Add file → Upload files**, and drag in the new copy. The name and folder have to match the old file, or the site will keep the old one and add a second file.
-4. Write a short summary, such as `Update the Chinese caption`. Click **Commit changes**.
-5. Wait a minute, then refresh the live page. If the old page is still there, refresh again with Ctrl+F5.
+Say:
 
-## If you only need to change a sentence
+- the page address
+- whether you were reading the English or the Chinese site
+- what you expected
+- what happened instead
+- the browser you used, if you know it (Note: Visitors should refrain from opening our website from third party apps that are not designated browsers, and should ideally not use QQ browser to open our site)
 
-1. Open the HTML file for that page in a text editor.
-2. Find the paragraph. Comments that begin with `EDIT:` mark the regions meant to be updated.
-3. Change the words. Save the file.
-4. Preview with the local server described below, then refresh the browser.
+A broken page includes a picture that does not appear, a link that goes nowhere, a button that does nothing, or a sentence that cannot be read. Use the same pull request as for a correction. In the larger box, give the details above. If you can see the faulty sentence, you may also propose the repair with the pencil.
 
-Leave the tags (`<p>`, `<a href="...">`, and so on) in place. Those tags are the structure. The words between them are the content.
+## After you send it
 
-## What is in this folder
+The suggestion is read when there is time. There is no promise of a quick answer, or of any answer. Keeping the site is secondary to having a life.
 
-| File | What it is |
-| --- | --- |
-| `index.html` | English homepage, including the winter-forest picture |
-| `zh/index.html` | Chinese homepage, including the painting for 《北中寒》 |
-| `about.html` | What the initiative is, and the seal |
-| `principles.html` | How ideas are approached |
-| `inquiry.html` | The overlapping subjects |
-| `library/index.html` | The reading room |
-| `work/index.html` | Work this initiative publishes itself |
-| `policies.html` | Accuracy, citation, copyright, privacy, and tools |
-| `assets/css/style.css` | The only stylesheet: type, color, and layout |
-| `assets/images/stamp.svg` | The seal used on the About page |
-| `assets/images/homepage-winter-forest.webp` | The English homepage drawing |
-| `assets/images/bei-zhong-han.webp` | The Chinese homepage painting |
-| `Stamp.jpg` | The hand drawing the seal follows |
-| `Coin-from-Knossos-Crete-with-labyrinth-190-100-BC-drawing-after-photograph-in-Kern.png` | The labyrinth drawing the seal's center follows |
+A suggestion can be accepted, changed, or declined. It can be declined because a source is missing, a link was not checked, a file would copy someone else’s work, or the piece does not fit the library or the work page. One suggestion does not create a duty to take the next one. Please keep a request within what you actually need corrected or added.
 
-The same navigation is copied at the top of every HTML file, and a shorter list is copied in every footer. If you add, rename, or remove a page, update both lists in every file. Pages inside `library/` and `work/` link upward with `../`, as in `../about.html` and `../assets/css/style.css`. Pages in the main folder link without `../`, as in `about.html`.
+## Please do not send
 
-Text in square brackets, such as `[address to be added]`, is a placeholder. When you have the real information, replace the words inside the brackets. If that text should look like ordinary prose, also remove `class="placeholder"` from the tag around it.
+- a copy of someone else’s book, paper, article, or image, unless written permission is included
+- a link you have not opened
+- a claim with no source, offered as if it were established
+- someone else’s words, idea, or result presented as your own
+- malicious code, abuse, a threat, or a plan to commit a crime
 
-Do not add a personal name, account, or email unless you have decided that the detail should be public.
+A submission of that last kind can be kept, together with the public account information that came with it, and reported to the relevant authorities.
 
-## Colors and type
+## Tools that write for you
 
-The look of the pages is set once, at the top of `assets/css/style.css`. The text color is a pine green, `#263B3B`. The page background is a cool off-white. The only strong color on the homepage is the cabin roof, `#C47745`. Body text uses a plain system font. Titles use Palatino when the computer has it, and Georgia when it does not.
+You may use a program to help draft a text, a note, or a piece of code, including a tool often called AI. The draft is not reliable just because a program produced it. A person has to check the sources, the claims, and the wording before anything is published. Please say when a program did a substantial part of the writing.
 
-Change a color there if you want it to change everywhere. You do not need to edit each page.
+---
 
-## The gecko
+# 访问者须知
 
-`assets/images/gecko.png` is one animal from an old print, set level so it rests on its feet, with all four feet. It sits beside “A place to begin” on the About page, next to the paragraphs on Bruno Latour. The four feet are the point. The climb is a relation among them, which is why the picture is there: a way of seeing mediation, not a claim that Latour drew a gecko.
+该资源库是本网站的公开副本。该网页以普通文件为基础。访问者无需创建账户。网站不以任何形式收集个人信息，且不会向访问者自动发送广告、推销等邮件。
 
-The full sheet is the TIFF in this folder, `Gecko_guttatus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ12300105.tiff`. The pages do not load that file. It is about 25 MB. Leave it out of the published site unless you specifically want the whole scan online.
+- 网站英文版：https://hunchback-19a.github.io/to2h/
+- 网站中文版：https://hunchback-19a.github.io/to2h/zh/
+- 英文版《使用说明与规范》：https://hunchback-19a.github.io/to2h/policies.html
+- 中文版《使用说明与规范》：https://hunchback-19a.github.io/to2h/zh/policies.html
 
-The sheet is labeled *Gecko guttatus*, Daud., with *Platydactylus* crossed out above the name and “Ind. orient.” written beside it. The catalog record dates the print between 1700 and 1880 and files it as UBA01 IZ12300105, box 47, item 123.02.049, in the Iconographia Zoologica at the Special Collections of the University of Amsterdam. That record gives the later name *Gekko gecko*. The print is in the public domain, and the scan on Wikimedia Commons is a straightforward photograph of it. The address is in the reference list.
+以下内容与《使用说明与规范》里关于图书室、原创作品、纠错和反馈意见的部分一致。
 
-The cut was made by a script that stays on this computer, next to the seal scripts, and is not part of the site:
+## 反馈意见
 
-`C:\Users\elain\Desktop\Fun\seal-construction\extract_gecko.py`
+反馈意见主要用于提交与改进或优化网站相关的建议。所有建议将由网站运营者审核，并决定是否采纳。网页运营者无法保证会（即时）给予回复，或采纳每个反馈意见。另外，提交反馈意见的访问者不会获得实验参与者、网站运营成员，或管理员等特殊权限。
 
-To replace the gecko, put a new picture at `assets/images/gecko.png` or change the `src` in `about.html`, and rewrite the `alt` text and the caption so they still describe the picture.
+反馈意见需通过在该网站的GitHub资源库中发起**pull request**提交。提交后的**pull request**需由资源库创建者或管理员（即网站运营者）审核（或修改）后才能正式加入网页。提交反馈前，访问者需注册或登录GitHub账户。访问者无需掌握编程知识，即可提交反馈。
 
-A one-footed frog was tried and then taken off the pages. The unused cut, `assets/images/frog.png`, is not linked. The script that made it, `extract_frog.py`, and its source scan, `wallace-frog.jpg`, stay in the seal-construction folder and are not part of the site.
+1. 打开 https://github.com/Hunchback-19A/to2h 并登录。
+2. 打开对应的网页文件。英文版网站的相关文件在资源库的最外层目录中。中文版页面的相关文件位于名为 `zh` 的文件夹里。图书室内容位于 `library/index.html`文件中，中文版图书室的内容则存储于`zh/library/index.html`文件里。英文版的原创作品内容位于 `work/index.html`里，中文版原创作品栏内容在 `zh/work/index.html`中。
+3. 点击对应文件右上角的铅笔图标，即可直接在浏览器里修改文件内容。
+4. 请在标题（第一个）文本框内概括修改内容（如“修改中文版第2条假设”），并在标题下方文本框内写明修改前、修改后的内容，以及修改原因。
+5. 填写完毕后，点击下方**Propose changes**按钮，然后点击 **Create pull request**；如下方按钮为 **Commit changes**，请选择**Create a new branch for this commit and start a pull request**，以确保将反馈意见提交至网站运营者审核。
 
-## Change the homepage picture
+反馈意见所用语言需与访问者们意图修改的页面语言一致。
 
-The English homepage picture is a pen-and-ink winter forest. The cabin roof is the only color. The file is `assets/images/homepage-winter-forest.webp`. The Chinese homepage uses a different picture, `assets/images/bei-zhong-han.webp`, and its caption is in `zh/index.html`.
+## 向图书室推荐读物或其他作品
 
-1. Put the new image in `assets/images/`.
-2. In `index.html`, find `<figure class="hero">` and change the `src` of the image.
-3. Rewrite the `alt` text so it describes what a person would see.
-4. Set `width` and `height` to the image's pixel size.
-5. Update the caption under the image if the picture's subject changed.
+基于版权考虑，如无作者或其他有权授权的人员的相应书面许可，图书室不接受任何书籍、论文，或其他形式作品的（电子版）原件或扫描件；如推荐人已合法获取相关许可，请将许可与作品的（电子版）原件或扫描件一并提交。
 
-Use a picture you made, or one made for this site. Do not add a photograph or illustration you do not have permission to publish.
+如有包含作品（电子版）原件或扫描件等文件，但相关许可缺失的读物推荐，网站运营者将直接删除相关条目，不予审核。
 
-## Add a library entry
+读物推荐需包含以下内容：
 
-The library links out to books and papers. It does not host copies of them. In `library/index.html`, copy the block below and place it above the heading "How an entry is shaped". Fill in only details you can verify. If you cannot confirm a legitimate link, keep the link marked unset. Do not upload a copied book or journal article.
+- 标题
+- 作者、创作者、编辑，或相关机构
+- 出版或创作年份（如有，且已公开）
+- 资料类型，例如书、文章、译文、视频或音频等
+- 已初步核对过的作品链接
+- 简要说明推荐理由，比如，该作品是否跨越了常规的知识及文化体系分类（例如，“该作品结合社会学与文学，对《等待戈多》这部作品与日常生活的关系进行了详细分析“），是否适合和其他（图书室已有的）作品并列摆放，以作对比（中文版图书室中收录的《三条规律的四种讲法》就是很好的例子）。
 
-```html
-<article class="entry">
-  <p class="entry-meta">
-    <span>Author</span>
-    <span>Year</span>
-    <span>Book</span>
-  </p>
-  <h2>Title</h2>
-  <p>A short note on why the work is here, and what it might be read beside.</p>
-  <ul class="tag-list">
-    <li>Subject</li>
-  </ul>
-  <p><a href="https://example.com">Publisher or open copy</a></p>
-</article>
-```
+作品链接应为出版社、作者、期刊，图书馆官网等安全、可信的网站。访问者需初步确认所提交链接的安全性、可靠性。如访问者无法确认链接是否安全、可靠，或无法找到安全、可靠的作品链接，请提供作品标题及作者，并标明【所推荐作品暂无可靠链接】。
 
-## Add something to Work
+网站运营者会以人工或AI（大语言模型）形式对任何访问者提交的网页链接的安全性、可靠性进行进一步审核。图书室不会上架未经审核的链接。
 
-In `work/index.html`, add the piece under Published, In progress, or Notes, and say which of those it is. Name a speculation as a speculation. Link to a file only if this initiative has the right to share it. Put that file in a folder such as `work/files/` and link to it with a relative path, such as `files/note.pdf`.
+## 向原创作品投稿
 
-## The seal
+原创作品栏目主要用于探索和实验。其内容代替已经确立的学术研究，因此不能作为课业、学术研究，或商业项目等活动的依据。
 
-The seal on the About page is `assets/images/stamp.svg`. It is a printed circular mark in the same pine ink as the text, `#263B3B`, on a transparent background. It is meant to read like the stamp on a diploma: one color, a firm outer circle, and lettering set on arcs.
+原创作品包括但不限于以下内容：
 
-On the page it is shown at `15rem` wide (about 240 pixels at a usual browser setting). The file itself is a square of 500 by 500 units. The alternative text and the caption are in `about.html`, inside `<figure class="seal">`.
+- 看似毫无关联的事物或领域之间的联系
+- 用便于理解的平实语言讲述复杂、抽象概念的实验（如拉图尔的理念）
+- 表现上述关系的示意图或图表
+- 对该往赞实验目的或假设的补充、延伸，或修改
 
-The caption glosses the Greek line as "The Arbitrators of Nature and Society." That gloss is the site's own wording. The four characters on the upper arc are TO2H, the name of the initiative. The site does not expand those four characters into a longer phrase.
+出作品本身外，投稿还需包含以下内容：
 
-### What each part is doing
+1.稿件完成度：草稿（未完成）、初稿（已完成）、随笔或笔记，复稿（已完成，且已由专业编辑审稿或同行审核）等
+2. 文内引用及信息来源：需严谨参考合规的引用格式，详见网页使用规范说明
 
-The parts sit in layers, from the outside inward.
+网页运营者会对稿件进行审核，并有权决定是否发布。针对部分决定发布的稿件，网站运营者可能会提出修改意见。稿件由作者修改完毕且经网页运营者再次审核后，视修改情况决定是否发布。
 
-**The outer circle** is the edge of the stamp. An earlier thin inner circle was removed because it ran across the tops of the letters.
+## 反馈事实错误
 
-**TO2H** sits on the upper arc, in Palatino, turned to follow the circle. A small diamond stands just outside T, and another just outside H. Each diamond is turned so that one tip points along that letter's baseline, toward the letter.
+为方便网页运营者核对，提交反馈时请写明以下内容：
 
-**The Greek line** sits on the lower arc: οἱ διαιτητές τῆς Φύσεως καὶ τοῦ Νόμου. Letters within a word stay separate, with a small gap. The gap between words is wider, so the seven words can be told apart. The line stays inside the outer circle and clear of the wave bands.
+- 错误位于中文版还是英文版页面
+- 错误内容所在的栏目或具体篇目（如图书室《三种规律的四种讲法》，或原创作品里的某个作品）
+- 包含错误内容的原句或段落
+- 原句或段落中不符合事实的片段
+- （包含正确事实或内容的）来源依据；需写明作者、书名或篇名、页码和年份（如有；如无上述信息中的任何一项，需标明【信息缺失】，如【年份缺失】、【作者缺失】等）
 
-**The wave bands** take the place of the inner circles that diploma seals sometimes draw around the lettering. Two lines follow the outer circle. Between them, every other interval is filled with short vertical strokes, as in `Stamp.jpg`. The bands begin as a single line between the horn tips and become a pair of lines beyond that. They stop where they would cover the horns, the labyrinth, or the letters.
+事实错误包括但不限于错误的日期或人名、与原文不符的引文，或引用的参考资料里完全没有提及的观点及事实。对网站内容或展现形式持不同意见，属于反馈意见的范畴，不能被视作事实错误处理。
 
-**The horns** are empty outlines, not filled shapes. Their roots begin low, beside the outer wall of the labyrinth, and the tips gather under the numeral 2. The curves follow that outer wall until they leave it.
+如反馈内容经核实后属实，网站运营者将修正错误片段，并在不影响整体观感的前提下对修改过的内容添加有效期长达约6个月的标签，以便访问者查阅、知悉网站的反馈处理情况及内容修正记录。如严重影响观感，则不添加标签。
 
-**The labyrinth** is the center. It is the circular, walkable kind used on coins of Knossos: one path, with an opening. The opening is lined up under the 2. It is drawn from the Kern coin drawing named below, and it sits a little low in the circle so that it stays off the horns.
+## 提交页面异常或其他使用及运行故障、报错等
 
-### Requirements if the seal is redrawn
+报告需写明以下内容：
 
-Keep these if you replace or revise the picture:
+- 出现异常的页面网址
+- 英文版或中文版页面
+- 运行正常时，页面应显示或不应显示什么内容，应如何响应访问者的操作行为等
+- 实际异常内容或网页响应行为
+- 访问网页所用浏览器（注：访问者应尽量避免在微信等非浏览器的第三方软件打开该网站，且尽量避免使用QQ浏览器打开网页）
 
-- One ink color, `#263B3B`, and a transparent background.
-- A single outer circle, with the whole design inside it.
-- TO2H on the upper arc and the Greek sentence on the lower arc, both turned to the circle.
-- Letters that do not touch each other, do not cross the circle, and do not cross the wave bands. Keep a wider space between words than between letters.
-- Diamonds beside T and H, each turned so a tip follows that letter's curve and points toward the letter.
-- Wave bands that follow the outer circle, with every other interval hatched by short vertical strokes, and with no stroke laid on top of the horns, the labyrinth, or the letters.
-- Horns as open line drawings, roots low beside the labyrinth, tips meeting under the 2.
-- A circular Knossos labyrinth with one walkable path and the opening under the 2.
+图片不显示、链接打不开、按钮没有反应、句子或段落显示异常（如句子不完整、断句格式杂乱等），都属于页面异常。提交方法与上述提交反馈意见的方法一致。
 
-The letters and the labyrinth are drawn into the SVG file, including some embedded pictures. Changing a word inside `stamp.svg` with a text editor is not a reliable way to edit the seal. The practical way to replace it is to substitute the whole file, keep the name `stamp.svg`, and then raise the cache number described next.
+## 提交反馈后
 
-### Seeing a new seal after you replace the file
+网站运营者无法对提交的反馈做出以下保证：
+1. 即时查看或审核
+2. （即时）回复反馈内容
+3. 采纳或修改后采纳反馈意见
 
-Browsers remember images. `about.html` loads the seal as `assets/images/stamp.svg?v=99`. The `?v=99` is only a label. When you replace the file, change `99` to a higher number, such as `100`. Then refresh the About page. Also update the `alt` text on that image if the picture's contents changed, and keep the caption in step with the Greek line.
+涉及抄袭、剽窃，或包含恶意代码、网页链接的内容将不予发布。一经发现，网站运营者将视情况保留相关证据，并上报官府。因网站运营者的主要目标是“省时省力，好好生活”，希望诸位将反馈机制留给真正需要修改的网站内容，或有需要的用户。
 
-## Where the pictures come from
+## 该网站禁止提交包括但不限于以下内容：
 
-Three pictures governed the seal. Two further sources govern the lettering and the idea named on the About page.
+- 未获得书面转发许可的书、论文、文章、图片或其他任何形式的作品的（电子）原件、扫描件等文件
+- 未经访问者初步核验的网址
+- 没有来源、论述或论证过程，或冒充既定事实的说法
+- 抄袭、剽窃他人成果的任何所得内容、作品、产品，或收益等
+- 恶意代码、污言秽语、人身威胁，或犯罪计划等
 
-**`Stamp.jpg`**, in this folder, is the drawing the seal follows. It is the design original: the circle, the placement of TO2H and the Greek line, the diamonds, the horns gathered under the 2, and the hatched wave bands used in place of an inner ring. It is an unpublished project drawing, so it is described here rather than listed as a published book.
+如上所述，如有任何借助该网站损害他人利益、危害他人线上、线下人身、心理及财产安全的（违法）行为，网站运营者将保留相关证据，并视情况上报官府。
 
-**The labyrinth drawing** is the file `Coin-from-Knossos-Crete-with-labyrinth-190-100-BC-drawing-after-photograph-in-Kern.png`. The file name dates the coin to 190–100 B.C.E. and says the drawing follows a photograph in Kern. A published figure that uses this same caption identifies that photograph as Kern (1982), Figure 57. The English edition (Kern, 2000) is the easier book to find. Use the drawing as the model for the path. Do not put a scan of the book page on the website.
+## 自动化与人工智能
 
-**The horns** were traced from a picture file kept outside this folder: `minotaur_horns_by_phoenixignis_d7q0hy8-fullview.jpg`, on the desktop. That file name is the form DeviantArt uses for a download of a picture by the user phoenixignis. The date, the exact title, and the license were not saved with the project, so they are not guessed here. The seal keeps a one-color outline of the horn shapes and leaves the interior empty. Do not add the original colored file to this folder unless you have permission to publish it.
-
-**The lettering** uses Palatino, the typeface Hermann Zapf designed for the Stempel foundry (Zapf, 1950). On the seal the letters are drawn as shapes inside the SVG, so a visitor does not need the font installed to see them. On the pages, Palatino is requested and Georgia is the fallback.
-
-**The About page** names Bruno Latour as one starting point, for his attention to relationships among people, technologies, institutions, and knowledge, and for the idea that people already mediate the relations between nature and society rather than handing those relations to a transcendent authority. The page also says that Latour is not an authority whose conclusions have to be accepted. Two books a reader can use for that starting point are listed below (Latour, 1993, 2004).
-
-A few construction images also sit in `assets/images/`: `kern-maze.png`, `horn-left.png`, `horn-right.png`, `horn-outline.png`, and `stamp-drawing.png`. The pages do not display them. They are the pieces from which the seal was assembled. Because they are inside this folder, publishing the folder makes them reachable by their addresses.
-
-## Scripts that built the seal
-
-Three Python scripts built the seal. They stay on this computer, in a folder next to the website, and they are not part of the site:
-
-`C:\Users\elain\Desktop\Fun\seal-construction`
-
-* `extract_ref_horns.py` reads the horn picture on the desktop and keeps the outline.
-* `place_kern_maze.py` places the Knossos labyrinth and the horns, and writes `assets/images/stamp.svg`.
-* `ring_waves.py` paints the wave bands into that same file.
-
-Do not copy these scripts into the website folder, commit them, or send them out with the site. Running `place_kern_maze.py` or `ring_waves.py` rewrites the live seal. They need Python with Pillow, NumPy, and SciPy. Scratch pictures they write stay in that same folder.
-
-## Preview on your computer
-
-Opening an HTML file by double-clicking it can make links between folders behave differently from the published site. Use a small local server instead.
-
-1. Install Python if you do not already have it. The command below is part of a normal Python install.
-2. Open a terminal in this folder.
-3. Run:
-
-```text
-python -m http.server 8765
-```
-
-4. Visit `http://localhost:8765/`.
-5. Check the page you changed, and also any other page that shares its navigation or its picture.
-6. Stop the server with Ctrl+C when you are finished.
-
-## Publish with GitHub Pages
-
-The links are relative, so the same files work at the root of a site or in a project subpath such as `/repository-name/`.
-
-1. Put the files in the repository you intend to publish.
-2. In the repository settings, open Pages.
-3. Publish the branch and folder that contain `index.html`.
-
-Before you publish, look through the folder. Do not commit private notes, the original prompt, or reference files that should not be public. In particular, leave the original horn picture out of this folder unless its license allows publication. The reading room should link out to legitimate sources rather than include those files.
-
-## References
-
-Kern, H. (1982). *Labyrinthe: Erscheinungsformen und Deutungen: 5000 Jahre Gegenwart eines Urbilds*. Prestel.
-
-Kern, H. (2000). *Through the labyrinth: Designs and meanings over 5,000 years*. Prestel.
-
-Latour, B. (1993). *We have never been modern* (C. Porter, Trans.). Harvard University Press. (Original work published 1991)
-
-Latour, B. (2004). *Politics of nature: How to bring the sciences into democracy* (C. Porter, Trans.). Harvard University Press. (Original work published 1999)
-
-phoenixignis. (n.d.). *Minotaur horns* [Digital illustration]. DeviantArt. Local file: `minotaur_horns_by_phoenixignis_d7q0hy8-fullview.jpg`. The publication date and license were not recorded with this file.
-
-*Gecko guttatus* [Print]. (1700–1880). Iconographia Zoologica, Special Collections of the University of Amsterdam. https://commons.wikimedia.org/wiki/File:Gecko_guttatus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ12300105.tif
-
-Zapf, H. (1950). *Palatino* [Typeface]. Stempel.
+该网站允许访问者提交由人工智能（大语言模型）或其他自动化程度生成的文章、笔记，或代码等作品。如有此类作品，提交者需标明生成作品的大语言模型或自动化程序名称，以便网站运营者进行严格审核。之所以如此，是因为大语言模型生成的内容可靠性有限。这与其工作原理有关，并非刻意针对任何访问者，望理解。
