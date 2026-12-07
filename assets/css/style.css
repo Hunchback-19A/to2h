@@ -507,6 +507,90 @@ model-viewer {
   max-width: var(--wide);
 }
 
+.shelf {
+  margin: 1.6rem 0 0;
+  border-top: 1px solid var(--cloud);
+  max-width: var(--wide);
+}
+
+.shelf > summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.9rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.55rem;
+  line-height: 1.3;
+}
+
+.shelf > summary::-webkit-details-marker,
+.shelf > summary::marker {
+  display: none;
+  content: "";
+}
+
+.shelf-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.shelf-subtitle {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--spruce);
+}
+
+.shelf > summary::before {
+  content: "";
+  flex: none;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-top: 0.48rem;
+  border-right: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  transform: rotate(-45deg);
+}
+
+.shelf[open] > summary::before {
+  margin-top: 0.38rem;
+  transform: rotate(45deg);
+}
+
+.shelf-sub {
+  margin-top: 0;
+  margin-left: 1.2rem;
+  border-top: 0;
+}
+
+.shelf-sub > summary {
+  font-size: 1.2rem;
+  padding-top: 0.35rem;
+}
+
+html[lang|="zh"] .shelf > summary {
+  font-weight: 400;
+  font-size: 1.28rem;
+  line-height: 1.5;
+}
+
+html[lang|="zh"] .shelf > summary::before {
+  margin-top: 0.62rem;
+}
+
+html[lang|="zh"] .shelf[open] > summary::before {
+  margin-top: 0.5rem;
+}
+
+html[lang|="zh"] .shelf-sub > summary {
+  font-size: 1.05rem;
+}
+
 .entry-list {
   list-style: none;
   margin: 1.5rem 0 0;
