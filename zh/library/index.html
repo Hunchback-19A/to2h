@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>图书室 · 迷濛天</title>
   <meta name="description" content="图书室。收录看似格格不入的阅读资料，并以链接发布受版权保护的作品。">
-  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=102">
   <link rel="stylesheet" href="../../assets/css/zh-title.css">
 </head>
 <body>
@@ -35,8 +35,8 @@
     <p>为避免侵权，该图书室会以提供相关网页链接的形式发布受版权保护的阅读资料，并提供标题、作者、出版日期等相关信息。</p>
     <p>该图书室的栏目分类以不同资料的主题为依据，而非诸位熟悉的“科幻”、“悬疑”、“言情”等小说分类，或“物理”、“文学”、“天文”、“心理”等学科分类。图书室会为部分资料提供导读，为各位读者的探索提供背景信息。</p>
 
-    <section id="three-laws">
-      <h2>三条规律的四种讲法</h2>
+    <details class="shelf" id="three-laws">
+      <summary>三条规律的四种讲法</summary>
       <p>恩格斯、列宁、斯大林、毛泽东的作品里都提到了这三条规律，但他们对这些规律的理解各不相同。《三条规律的四种讲法》将他们四位的作品放在一起，方便感兴趣的读者自行比较、融合。此举的目的不仅为展现马克思主义的原貌，更是为了让读者们感受这套哲学思想的演变，体会一下，马克思主义在不同的人手里，与不同的文化环境产生碰撞后，给社会带来了怎样的（政治）影响。本站的图书室不提供原文、扫描件，或附件。该作品集里的所有链接均来自马克思主义文库（Marxists Internet Archive）的公开网页。</p>
       <ul class="entry-list">
         <li class="entry">
@@ -62,7 +62,7 @@
           <p><a href="https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm">英文译本</a>。</p>
         </li>
       </ul>
-    </section>
+    </details>
 
     <p class="placeholder">【图书室所有上架的资料链接都已经由人工或AI核对，确保准确、安全。图书室禁止上架未经核对的链接。如有缺少安全、准确的链接的情况，图书室仅提供资料标题、作者等信息，供读者自行搜索。此类资料的链接将被标注为【未设定】。]</p>
 
@@ -95,5 +95,22 @@
     <p class="footer-meta">© 版权归大自然所有。</p>
     <p class="footer-meta">引导栏上方的壁虎取自 <cite>Gecko guttatus</cite>，阿姆斯特丹大学特别馆藏 Iconographia Zoologica 中一幅1700至1880年间的版画。原作品取自<a href="https://commons.wikimedia.org/wiki/File:Gecko_guttatus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ12300105.tif">维基共享</a>，属于公有领域，可自由使用。</p>
   </footer>
+  <script>
+    (function () {
+      function openFromHash() {
+        var id = location.hash.slice(1);
+        if (!id) return;
+        var el = document.getElementById(id);
+        if (!el) return;
+        var node = el;
+        while (node) {
+          if (node.tagName === "DETAILS") node.open = true;
+          node = node.parentElement;
+        }
+      }
+      openFromHash();
+      window.addEventListener("hashchange", openFromHash);
+    })();
+  </script>
 </body>
 </html>
